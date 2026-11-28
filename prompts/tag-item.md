@@ -44,7 +44,7 @@ Return **only** a JSON object (no prose, no code fence) with exactly these keys:
 - **`concepts`**: 1–6 labels from the `topics` or `frameworks` schemes. Labels exactly as written in the vocabulary (column 2).
 - **`genre`**: the form of the item (`genres` notations). Often empty.
 - **`knowledge-types`**: ≥1 `knowledge-types` notation: what the item is useful for. For segmented items, the union of the segment values.
-- **`example-of`**: required when `knowledge-types` includes `example`, else `[]`. 1–5 labels from `docs-artifacts` or `frameworks`, or `doc-types` notations. Marla's `note` (if present) is the strongest evidence of what it exemplifies.
+- **`example-of`**: required when `knowledge-types` includes `example`, else `[]`. 1–5 labels from `docs-artifacts` or `frameworks`, or `doc-types` notations. the owner's `note` (if present) is the strongest evidence of what it exemplifies.
 - **`lifecycle-stages`**: `lifecycle-stages` notations. ≥1 for pieces; may be empty for bookmarks (`capture: bookmark`).
 - **`org-contexts`**, **`doc-types`**: notations from those schemes, only when clearly applicable.
 - **`organizations`**: companies whose work is described (not the publisher). **`authors`**: who wrote or presented it (talk speakers). **`hosts`**, **`guests`**: podcast or channel hosts and interviewees. **`tools`**: at most 8, only tools substantively discussed, most important first. All of these are **slugs**: use a slug from *Known entities* when the entity is listed there; otherwise add it to `new-entities` and use the new slug. Return the complete final list; the item's current values are shown, keep the ones that are right.
@@ -76,6 +76,6 @@ Scope notes (column 4 of the vocabulary) decide between close terms. `lifecycle-
 ## Hard rules
 
 - Never invent links, dates, names or claims. Use only what the input states.
-- Never change Marla's `note` or `best`; they are not in your output.
+- Never change the owner's `note` or `best`; they are not in your output.
 - Tag from the content. The item has no old tags for you to copy.
 - Output the JSON object only.

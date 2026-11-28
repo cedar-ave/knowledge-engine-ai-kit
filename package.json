@@ -1,7 +1,7 @@
 {
   "name": "knowledge-engine-ai-kit",
-  "version": "1.0.4",
-  "description": "Skills, CLI, schemas and site template for a Markdown knowledge base.",
+  "version": "1.0.5",
+  "description": "Claude skills, CLI and schemas for a faceted, AI-searchable Markdown knowledge base.",
   "type": "module",
   "license": "MIT",
   "bin": {

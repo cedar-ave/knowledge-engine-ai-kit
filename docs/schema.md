@@ -33,7 +33,6 @@ Validation stack for `items/`: `google:okf:0.1`, `manni:core:1.0.0`, `manni:stru
 | `part-of` | Dublin Core `dcterms:isPartOf` | `id` of the source item |
 | `meta-provenance` | manni ai-context | manni's shape: `generated-by`, `fields` (JSON Pointers), `confidence`. Stored outside the page in `items.metadata.yaml`, declared by `externalMetadata` in `manni.config.yaml`. Deleting an entry marks it reviewed |
 | `last-reviewed` | manni stewardship (key and pattern) | Date a human last reviewed the metadata. The kit schema repeats manni's pattern instead of adding `manni:stewardship` to the stack, because that schema wants `authors` outside the page |
-| `notion-url` | kit | Migration trace. Remove after Phase 12 |
 
 ## External metadata
 
